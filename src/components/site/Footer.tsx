@@ -57,8 +57,6 @@ export function Footer() {
               <li>
                 <a
                   href={phoneUrl}
-                  target="_blank"
-                  rel="noreferrer noopener"
                   className="text-muted-foreground transition-colors hover:text-[var(--champagne)]"
                 >
                   +1 778 300 9412
