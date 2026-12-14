@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Mail, MessageCircle, MapPin } from "lucide-react";
+import { ArrowRight, Mail, Phone, MapPin } from "lucide-react";
 import { Reveal } from "@/components/site/Reveal";
 import { MagneticLink } from "@/components/site/MagneticLink";
 import { FloatingBlobs } from "@/components/site/FloatingBlobs";
@@ -31,7 +31,7 @@ import canadaFlagSoft from "@/assets/canada-flag-soft.jpg";
 
 import processRibbon from "@/assets/v3/process-ribbon.png";
 import { processSteps, stageExplanations } from "@/data/processSteps";
-import { contact, mailtoUrl, whatsappUrl } from "@/data/contact";
+import { contact, mailtoUrl, phoneUrl } from "@/data/contact";
 
 
 const serviceIcons: Record<string, string> = {
@@ -867,14 +867,14 @@ export default function Home() {
                 </a>
               </li>
               <li className="flex items-center gap-3">
-                <MessageCircle size={16} className="shrink-0 text-[var(--champagne)]" />
+                <Phone size={16} className="shrink-0 text-[var(--champagne)]" />
                 <a
                   href={whatsappUrl}
                   target="_blank"
                   rel="noreferrer noopener"
                   className="text-muted-foreground hover:text-foreground"
                 >
-                  @saif.studio
+                  +1 778 300 9412
                 </a>
               </li>
               <li className="flex items-center gap-3 text-muted-foreground">
