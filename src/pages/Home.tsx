@@ -870,8 +870,6 @@ export default function Home() {
                 <Phone size={16} className="shrink-0 text-[var(--champagne)]" />
                 <a
                   href={phoneUrl}
-                  target="_blank"
-                  rel="noreferrer noopener"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   +1 778 300 9412
