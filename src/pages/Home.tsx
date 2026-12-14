@@ -869,7 +869,7 @@ export default function Home() {
               <li className="flex items-center gap-3">
                 <Phone size={16} className="shrink-0 text-[var(--champagne)]" />
                 <a
-                  href={whatsappUrl}
+                  href={phoneUrl}
                   target="_blank"
                   rel="noreferrer noopener"
                   className="text-muted-foreground hover:text-foreground"
