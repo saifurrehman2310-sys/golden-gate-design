@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { contact, mailtoUrl, whatsappUrl } from "@/data/contact";
+import { contact, mailtoUrl, phoneUrl } from "@/data/contact";
 
 export function Footer() {
   return (
@@ -56,12 +56,12 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href={whatsappUrl}
+                  href={phoneUrl}
                   target="_blank"
                   rel="noreferrer noopener"
                   className="text-muted-foreground transition-colors hover:text-[var(--champagne)]"
                 >
-                  WhatsApp
+                  +1 778 300 9412
                 </a>
               </li>
               <li className="text-muted-foreground">Pune, India</li>
