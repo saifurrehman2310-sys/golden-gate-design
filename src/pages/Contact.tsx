@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { ArrowRight, Mail, MessageCircle, MapPin } from "lucide-react";
+import { ArrowRight, Mail, Phone, MapPin } from "lucide-react";
 import { toast } from "sonner";
 import { Reveal } from "@/components/site/Reveal";
 import { FloatingBlobs, defaultBlobScatter } from "@/components/site/FloatingBlobs";
-import { contact, mailtoUrl, whatsappUrl } from "@/data/contact";
+import { contact, mailtoUrl, phoneUrl } from "@/data/contact";
 
 const budgets = [
   "Essential Website — CA$389",
@@ -142,14 +142,14 @@ export default function Contact() {
                   </a>
                 </li>
                 <li className="flex gap-4">
-                  <MessageCircle size={18} className="mt-0.5 shrink-0 text-[var(--gold)]" />
+                  <Phone size={18} className="mt-0.5 shrink-0 text-[var(--gold)]" />
                   <a
-                    href={whatsappUrl}
+                    href={phoneUrl}
                     target="_blank"
                     rel="noreferrer noopener"
                     className="lux-link"
                   >
-                    Message on WhatsApp
+                    +1 778 300 9412
                   </a>
                 </li>
                 <li className="flex gap-4 text-muted-foreground">
