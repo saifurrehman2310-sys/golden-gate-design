@@ -1,16 +1,11 @@
 /**
- * PLACEHOLDER CONTACT DETAILS: NOT VERIFIED BUSINESS CONTACTS.
- *
- * These values are placeholders and must be replaced with the real WhatsApp number and a mailbox
- * Saif Studio actually reads BEFORE the site accepts real customer enquiries. The contact form's
- * mailto recipient uses `email`. Set `verified` to true only once both are confirmed real.
+ * Saif Studio's public contact details.
  */
 export const contact = {
-  email: "hello@saifstudio.com",
-  /** Digits only, with country code, as used in https://wa.me/<number> */
-  whatsappNumber: "919999999999",
-  verified: false,
+  email: "saifstudio.media@gmail.com",
+  /** E.164 digits only, used for direct phone links. */
+  phoneNumber: "17783009412",
 } as const;
 
-export const whatsappUrl = `https://wa.me/${contact.whatsappNumber}`;
+export const phoneUrl = `tel:+${contact.phoneNumber}`;
 export const mailtoUrl = `mailto:${contact.email}`;
