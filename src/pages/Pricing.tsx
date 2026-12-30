@@ -101,6 +101,27 @@ export default function Pricing() {
           aria-hidden
         />
         <FloatingBlobs positions={defaultBlobScatter} />
+        <Reveal delay={80}>
+          <div className="glass-frame glass-edge mb-12 rounded-2xl p-7 lg:flex lg:items-center lg:justify-between lg:gap-10 lg:p-9">
+            <div className="max-w-2xl">
+              <p className="text-xs uppercase tracking-[0.3em] text-[var(--gold)]">Founding-client offer · 2 spots</p>
+              <h2 className="mt-3 text-2xl font-semibold sm:text-3xl">
+                A focused website, <span className="text-gold-gradient">CA$349.</span>
+              </h2>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                One custom-designed page with up to five sections, mobile-ready layout, enquiry setup and basic on-page SEO. A smaller starting point for businesses that need a clear, professional web presence.
+              </p>
+              <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
+                50% to begin, 50% after approval before launch. Domain registration and paid third-party services are separate; any additional scope is quoted first.
+              </p>
+            </div>
+            <div className="mt-6 shrink-0 lg:mt-0">
+              <MagneticLink to="/contact?package=Founding%20Client%20Website" variant="gold">
+                Ask about the offer
+              </MagneticLink>
+            </div>
+          </div>
+        </Reveal>
         <div className="grid items-stretch gap-6 lg:grid-cols-3">
           {tiers.map((t, i) => (
             <Reveal key={t.name} delay={i * 100}>
