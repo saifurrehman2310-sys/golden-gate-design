@@ -7,6 +7,7 @@ import { FloatingBlobs, defaultBlobScatter } from "@/components/site/FloatingBlo
 import { contact, mailtoUrl, phoneUrl } from "@/data/contact";
 
 const budgets = [
+  "Founding Client Website — CA$349",
   "Essential Website — CA$389",
   "Lead Generation Website — CA$589",
   "Smart Website — CA$989",
